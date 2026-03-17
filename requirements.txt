@@ -1,0 +1,4 @@
+Pillow==8.4.0
+pyfiglet==0.8.post1
+PySimpleGUI
+tqdm==4.65.0
